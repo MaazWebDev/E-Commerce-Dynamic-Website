@@ -555,7 +555,7 @@ onAuthStateChanged(auth, (user) => {
     loginLink.style.display = 'none'
     // ...
   } else {
-    window.location.href = 'registration.html'
+    window.location.href = 'index.html'
     // User is signed out
     // ...
   }
